@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+.vscode/
+.DS_Store
+*.pt
+*.zip
+/data/
+/phase4/
+/weights/
+/results/
+/runs/
+/figures/
+/demo/
+/environment/
+*.mp4
